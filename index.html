@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated Timetable Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Automated Timetable Management System</h1>
+
+    <div id="user-selection">
+        <label for="user-type">Select User Type:</label>
+        <select id="user-type">
+            <option value="teacher">Teacher</option>
+            <option value="student">Student</option>
+            <option value="classroom">Classroom</option>
+        </select>
+
+        <label for="user-input">Enter Name / Batch:</label>
+        <input type="text" id="user-input" placeholder="Enter teacher name or student batch name">
+
+        <button id="fetch-timetable">Fetch Timetable</button>
+    </div>
+
+    <div id="timetable">
+        <h2>Timetable:</h2>
+        <table id="timetable-table">
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Time Slot</th>
+                    <th>Classroom</th>
+                    <th>Teacher</th>
+                    <th>Batch</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Timetable data will be inserted here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
